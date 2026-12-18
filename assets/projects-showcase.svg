@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Featured open-source projects: QuickCap v2.2.0 and swarm-forge v0.3.0">
+  <defs>
+    <linearGradient id="canvas-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0c1220"/>
+    </linearGradient>
+    <linearGradient id="card-qc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1726"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="card-sf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11152c"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="bar-qc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="bar-sf" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="qc-glow" cx="15%" cy="10%" r="60%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sf-glow" cx="85%" cy="10%" r="60%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer background -->
+  <rect x="0" y="0" width="1200" height="320" rx="16" fill="url(#canvas-bg)"/>
+
+  <!-- LEFT CARD: QuickCap v2.2.0 -->
+  <g transform="translate(16, 16)">
+    <rect x="0" y="0" width="576" height="288" rx="16" fill="url(#card-qc)"/>
+    <rect x="0" y="0" width="576" height="288" rx="16" fill="url(#qc-glow)"/>
+    <rect x="0.75" y="0.75" width="574.5" height="286.5" rx="15.25" fill="none" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.5"/>
+    <rect x="24" y="0" width="132" height="3" rx="1.5" fill="url(#bar-qc)"/>
+
+    <!-- Header -->
+    <g transform="translate(28, 30)">
+      <rect x="0" y="2" width="40" height="40" rx="10" fill="#082f49" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="20" cy="22" r="8" fill="none" stroke="#22d3ee" stroke-width="2.2"/>
+      <circle cx="20" cy="22" r="3.2" fill="#34d399"/>
+
+      <text x="54" y="23" class="sans" font-size="24" font-weight="800" fill="#f8fafc">QuickCap</text>
+      <rect x="172" y="5" width="66" height="22" rx="11" fill="#064e3b" fill-opacity="0.85" stroke="#34d399" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="205" y="20" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#6ee7b7">v2.2.0</text>
+
+      <rect x="466" y="5" width="54" height="22" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="493" y="20" text-anchor="middle" class="mono" font-size="11" fill="#cbd5e1">MIT</text>
+
+      <text x="54" y="42" class="mono" font-size="11.5" fill="#67e8f9">C# · .NET 8 · WinForms · FFmpeg · NAudio</text>
+    </g>
+
+    <!-- Summary -->
+    <text x="28" y="104" class="sans" font-size="13.5" fill="#cbd5e1">Ultra-lightweight Windows screen recorder with Instant Replay (10s–5m),</text>
+    <text x="28" y="124" class="sans" font-size="13.5" fill="#cbd5e1">live annotation, keystroke overlay, and one-click MP3 audio extraction.</text>
+
+    <!-- Metric tiles -->
+    <g transform="translate(28, 146)">
+      <rect x="0" y="0" width="166" height="54" rx="10" fill="#070d19" stroke="#1e293b" stroke-width="1"/>
+      <text x="14" y="22" class="mono" font-size="11" fill="#94a3b8">IDLE RAM</text>
+      <text x="14" y="42" class="sans" font-size="17" font-weight="700" fill="#22d3ee">~25 MB</text>
+
+      <rect x="177" y="0" width="166" height="54" rx="10" fill="#070d19" stroke="#1e293b" stroke-width="1"/>
+      <text x="191" y="22" class="mono" font-size="11" fill="#94a3b8">WINDOWS CI</text>
+      <text x="191" y="42" class="sans" font-size="17" font-weight="700" fill="#34d399">101/101 Pass</text>
+
+      <rect x="354" y="0" width="166" height="54" rx="10" fill="#070d19" stroke="#1e293b" stroke-width="1"/>
+      <text x="368" y="22" class="mono" font-size="11" fill="#94a3b8">LOCALIZATION</text>
+      <text x="368" y="42" class="sans" font-size="17" font-weight="700" fill="#e2e8f0">EN / TR / DE</text>
+    </g>
+
+    <!-- Visual mini-bars -->
+    <g transform="translate(28, 218)">
+      <text x="0" y="13" class="mono" font-size="11" fill="#94a3b8">CI Test Suite</text>
+      <rect x="110" y="4" width="272" height="9" rx="4.5" fill="#1e293b"/>
+      <rect x="110" y="4" width="272" height="9" rx="4.5" fill="url(#bar-qc)"/>
+      <text x="394" y="13" class="mono" font-size="11" font-weight="600" fill="#6ee7b7">101 / 101</text>
+
+      <text x="0" y="34" class="mono" font-size="11" fill="#94a3b8">Encoders</text>
+      <rect x="110" y="25" width="272" height="9" rx="4.5" fill="#1e293b"/>
+      <rect x="110" y="25" width="272" height="9" rx="4.5" fill="#22d3ee"/>
+      <text x="394" y="34" class="mono" font-size="10.5" fill="#a5f3fc">NVENC·AMF·QSV·x264</text>
+
+      <text x="0" y="55" class="mono" font-size="11" fill="#94a3b8">i18n Coverage</text>
+      <rect x="110" y="46" width="272" height="9" rx="4.5" fill="#1e293b"/>
+      <rect x="110" y="46" width="272" height="9" rx="4.5" fill="#34d399"/>
+      <text x="394" y="55" class="mono" font-size="10.5" fill="#cbd5e1">267 keys · 0 telem.</text>
+    </g>
+  </g>
+
+  <!-- RIGHT CARD: swarm-forge v0.3.0 -->
+  <g transform="translate(608, 16)">
+    <rect x="0" y="0" width="576" height="288" rx="16" fill="url(#card-sf)"/>
+    <rect x="0" y="0" width="576" height="288" rx="16" fill="url(#sf-glow)"/>
+    <rect x="0.75" y="0.75" width="574.5" height="286.5" rx="15.25" fill="none" stroke="#818cf8" stroke-opacity="0.34" stroke-width="1.5"/>
+    <rect x="24" y="0" width="132" height="3" rx="1.5" fill="url(#bar-sf)"/>
+
+    <!-- Header -->
+    <g transform="translate(28, 30)">
+      <rect x="0" y="2" width="40" height="40" rx="10" fill="#1e1b4b" stroke="#818cf8" stroke-opacity="0.6" stroke-width="1"/>
+      <circle cx="14" cy="16" r="3" fill="#818cf8"/>
+      <circle cx="26" cy="16" r="3" fill="#a78bfa"/>
+      <circle cx="20" cy="28" r="3" fill="#c4b5fd"/>
+      <line x1="14" y1="16" x2="26" y2="16" stroke="#818cf8" stroke-width="1.5"/>
+      <line x1="14" y1="16" x2="20" y2="28" stroke="#a78bfa" stroke-width="1.5"/>
+      <line x1="26" y1="16" x2="20" y2="28" stroke="#a78bfa" stroke-width="1.5"/>
+
+      <text x="54" y="23" class="sans" font-size="24" font-weight="800" fill="#f8fafc">swarm-forge</text>
+      <rect x="206" y="5" width="66" height="22" rx="11" fill="#312e81" fill-opacity="0.85" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="239" y="20" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#c7d2fe">v0.3.0</text>
+
+      <rect x="466" y="5" width="54" height="22" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <text x="493" y="20" text-anchor="middle" class="mono" font-size="11" fill="#cbd5e1">MIT</text>
+
+      <text x="54" y="42" class="mono" font-size="11.5" fill="#a5b4fc">TypeScript · Node.js &gt;= 20 · Zod · Vitest · Biome</text>
+    </g>
+
+    <!-- Summary -->
+    <text x="28" y="104" class="sans" font-size="13.5" fill="#cbd5e1">Single source of truth for AI agent rules, reusable skills, conflict detection,</text>
+    <text x="28" y="124" class="sans" font-size="13.5" fill="#cbd5e1">token budgets, security audits, and multi-agent swarm execution plans.</text>
+
+    <!-- Metric tiles -->
+    <g transform="translate(28, 146)">
+      <rect x="0" y="0" width="166" height="54" rx="10" fill="#070d19" stroke="#1e293b" stroke-width="1"/>
+      <text x="14" y="22" class="mono" font-size="11" fill="#94a3b8">IDE TARGETS</text>
+      <text x="14" y="42" class="sans" font-size="17" font-weight="700" fill="#818cf8">8 AI IDEs</text>
+
+      <rect x="177" y="0" width="166" height="54" rx="10" fill="#070d19" stroke="#1e293b" stroke-width="1"/>
+      <text x="191" y="22" class="mono" font-size="11" fill="#94a3b8">TEST SUITE</text>
+      <text x="191" y="42" class="sans" font-size="17" font-weight="700" fill="#34d399">96/96 Pass</text>
+
+      <rect x="354" y="0" width="166" height="54" rx="10" fill="#070d19" stroke="#1e293b" stroke-width="1"/>
+      <text x="368" y="22" class="mono" font-size="11" fill="#94a3b8">SECURITY SCAN</text>
+      <text x="368" y="42" class="sans" font-size="17" font-weight="700" fill="#c4b5fd">17 Rules</text>
+    </g>
+
+    <!-- Visual mini-bars -->
+    <g transform="translate(28, 218)">
+      <text x="0" y="13" class="mono" font-size="11" fill="#94a3b8">Vitest Suite</text>
+      <rect x="110" y="4" width="272" height="9" rx="4.5" fill="#1e293b"/>
+      <rect x="110" y="4" width="272" height="9" rx="4.5" fill="url(#bar-sf)"/>
+      <text x="394" y="13" class="mono" font-size="11" font-weight="600" fill="#c7d2fe">96 / 96</text>
+
+      <text x="0" y="34" class="mono" font-size="11" fill="#94a3b8">CLI Surface</text>
+      <rect x="110" y="25" width="272" height="9" rx="4.5" fill="#1e293b"/>
+      <rect x="110" y="25" width="204" height="9" rx="4.5" fill="#818cf8"/>
+      <text x="394" y="34" class="mono" font-size="10.5" fill="#c7d2fe">12 commands</text>
+
+      <text x="0" y="55" class="mono" font-size="11" fill="#94a3b8">Registry</text>
+      <rect x="110" y="46" width="272" height="9" rx="4.5" fill="#1e293b"/>
+      <rect x="110" y="46" width="180" height="9" rx="4.5" fill="#a78bfa"/>
+      <text x="394" y="55" class="mono" font-size="10.5" fill="#cbd5e1">10 skills · 4 presets</text>
+    </g>
+  </g>
+</svg>
