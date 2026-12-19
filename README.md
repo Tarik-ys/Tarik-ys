@@ -7,10 +7,10 @@ Software developer focused on lightweight Windows utilities and AI developer too
 
 ### Projects
 
-<img src="./assets/projects-showcase.svg" alt="QuickCap v2.2.0 and swarm-forge v0.3.0" width="100%" />
+<img src="./assets/projects-showcase.svg" alt="QuickCap v2.2.0 and swarm-forge v0.4.0" width="100%" />
 
 - **[QuickCap](https://github.com/Tarik-ys/QuickCap)** — Low-overhead Windows screen recorder (`C#`, `.NET 8`, `FFmpeg`, `NAudio`) with Instant Replay, live annotation, keystroke overlay, and MP3 extraction. [Release v2.2.0](https://github.com/Tarik-ys/QuickCap/releases/tag/v2.2.0) · [Website](https://tarik-ys.github.io/QuickCap/)
-- **[swarm-forge](https://github.com/Tarik-ys/swarm-forge)** — CLI and library (`TypeScript`, `Node.js`, `Zod`) to manage agent rules, reusable skills, conflict checks, token budgets, security audits, and multi-agent plans across 8 AI IDEs. [Release v0.3.0](https://github.com/Tarik-ys/swarm-forge/releases/tag/v0.3.0)
+- **[swarm-forge](https://github.com/Tarik-ys/swarm-forge)** — CLI and library (`TypeScript`, `Node.js`, `Zod`) to manage agent rules, reusable skills, conflict checks, rule optimization, HTML governance reports, security audits, an MCP stdio server, a GitHub Action, and multi-agent plans across 8 AI IDEs. [Release v0.4.0](https://github.com/Tarik-ys/swarm-forge/releases/tag/v0.4.0)
 
 ### Stack
 

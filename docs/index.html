@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Tarik-ys — Ultra-lightweight desktop tools and AI developer infrastructure. Featuring QuickCap v2.2.0 and swarm-forge v0.3.0." />
+  <meta name="description" content="Tarik-ys — Ultra-lightweight desktop tools and AI developer infrastructure. Featuring QuickCap v2.2.0 and swarm-forge v0.4.0." />
   <meta name="theme-color" content="#09090b" />
   <title>Tarik-ys — Open Source</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='6' fill='%2309090b' stroke='%2327272a' stroke-width='2'/%3E%3Cpath d='M9 11l6 5-6 5M17 21h6' stroke='%23f4f4f5' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
@@ -834,11 +834,11 @@
               </tr>
               <tr>
                 <th scope="row">swarm-forge</th>
-                <td>v0.3.0</td>
+                <td>v0.4.0</td>
               </tr>
               <tr>
                 <th scope="row" data-i18n="term.tests">Tests</th>
-                <td>197 / 197</td>
+                <td>231 / 231</td>
               </tr>
               <tr>
                 <th scope="row" data-i18n="term.privacy">Telemetry</th>
@@ -857,12 +857,12 @@
         <div class="metric-cell">
           <div class="metric-value">2</div>
           <div class="metric-label" data-i18n="m1.label">OSS Releases</div>
-          <div class="metric-note" data-i18n="m1.note">QuickCap v2.2.0 · swarm-forge v0.3.0</div>
+          <div class="metric-note" data-i18n="m1.note">QuickCap v2.2.0 · swarm-forge v0.4.0</div>
         </div>
         <div class="metric-cell">
-          <div class="metric-value">197</div>
+          <div class="metric-value">231</div>
           <div class="metric-label" data-i18n="m2.label">Automated Tests</div>
-          <div class="metric-note" data-i18n="m2.note">101 Windows CI + 96 Vitest</div>
+          <div class="metric-note" data-i18n="m2.note">101 Windows CI + 130 Vitest</div>
         </div>
         <div class="metric-cell">
           <div class="metric-value">8</div>
@@ -892,7 +892,7 @@
           </button>
           <button type="button" class="tab-btn" role="tab" id="tab-sf" aria-selected="false" aria-controls="panel-sf" tabindex="-1">
             <span>swarm-forge</span>
-            <span class="tab-ver">v0.3.0</span>
+            <span class="tab-ver">v0.4.0</span>
           </button>
         </div>
       </div>
@@ -993,14 +993,14 @@
           <div>
             <div class="sp-title-row">
               <h3>swarm-forge</h3>
-              <span class="sp-meta">v0.3.0 · MIT · <span data-i18n="sf.badgeSec">17 Security Rules</span></span>
+              <span class="sp-meta">v0.4.0 · MIT · <span data-i18n="sf.badgeSec">MCP Server · GitHub Action</span></span>
             </div>
             <p class="sp-summary" data-i18n="sf.summary">
-              Single source of truth for AI agent rules, reusable skills, conflict detection, token budgets, security audits (prompt-injection &amp; secret leak scanner), and multi-agent swarm plans.
+              Single source of truth for AI agent rules, reusable skills, deterministic rule optimization, HTML governance reports, security audits, a native MCP stdio server, a GitHub Action, and multi-agent swarm plans.
             </p>
           </div>
           <div class="sp-links">
-            <a class="btn btn-primary btn-sm" href="https://github.com/Tarik-ys/swarm-forge/releases/tag/v0.3.0" target="_blank" rel="noopener noreferrer" data-i18n="common.releaseSf">Release v0.3.0</a>
+            <a class="btn btn-primary btn-sm" href="https://github.com/Tarik-ys/swarm-forge/releases/tag/v0.4.0" target="_blank" rel="noopener noreferrer" data-i18n="common.releaseSf">Release v0.4.0</a>
             <a class="btn btn-sm" href="https://github.com/Tarik-ys/swarm-forge" target="_blank" rel="noopener noreferrer" data-i18n="common.repo">Repository</a>
           </div>
         </div>
@@ -1010,6 +1010,7 @@
           <span>Node.js &gt;= 20</span>
           <span>Zod</span>
           <span>Commander</span>
+          <span>MCP</span>
           <span>Vitest</span>
           <span>Biome</span>
         </div>
@@ -1021,7 +1022,7 @@
           </div>
           <div class="sp-stat">
             <div class="sp-stat-k" data-i18n="sf.st2k">CLI Surface</div>
-            <div class="sp-stat-v">12 commands</div>
+            <div class="sp-stat-v">15 commands</div>
           </div>
           <div class="sp-stat">
             <div class="sp-stat-k" data-i18n="sf.st3k">Registry</div>
@@ -1029,7 +1030,7 @@
           </div>
           <div class="sp-stat">
             <div class="sp-stat-k" data-i18n="sf.st4k">Test Suite</div>
-            <div class="sp-stat-v">96 / 96 tests</div>
+            <div class="sp-stat-v">130 / 130 tests</div>
           </div>
         </div>
 
@@ -1038,9 +1039,9 @@
             <h4 data-i18n="common.features">Key Features</h4>
             <ul class="feature-list">
               <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="sf.f1">Compile rules &amp; skills once and sync deterministically across 8 AI coding IDEs.</span></li>
-              <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="sf.f2">Security audit scanner with 17 rules catching prompt injections and secret leaks.</span></li>
-              <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="sf.f3">Token budget tracking and conflict detection to eliminate contradictory rules.</span></li>
-              <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="sf.f4">12 CLI commands with 10 curated skills and 4 built-in stack presets.</span></li>
+              <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="sf.f2">Native MCP stdio server (6 tools, 3 resource types) and reusable GitHub Action.</span></li>
+              <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="sf.f3">Self-contained HTML governance report, deterministic rule optimizer, and doctor --fix.</span></li>
+              <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="sf.f4">15 CLI commands with 10 curated skills, 4 stack presets, and 17 security rules.</span></li>
               <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="sf.f5">Wave-based multi-agent swarm planning with clear ownership boundaries.</span></li>
             </ul>
             <p class="ide-list">
@@ -1056,15 +1057,15 @@
                 <span data-i18n="sf.a1">Single source of truth</span>
               </li>
               <li>
-                <strong>Zod Schema &amp; Security Audit</strong>
-                <span data-i18n="sf.a2">17 rules + conflict check</span>
+                <strong>Optimizer, Security Audit &amp; Conflict Check</strong>
+                <span data-i18n="sf.a2">17 rules + auto-fix</span>
               </li>
               <li>
-                <strong>Token Budgets &amp; Diff Engine</strong>
-                <span data-i18n="sf.a3">Deterministic validation</span>
+                <strong>HTML Governance Report &amp; MCP Server</strong>
+                <span data-i18n="sf.a3">Matrix, budgets &amp; stdio tools</span>
               </li>
               <li>
-                <strong>8 IDE Adapters + Swarm Plan</strong>
+                <strong>8 IDE Adapters, GitHub Action &amp; Swarm Plan</strong>
                 <span data-i18n="sf.a4">Synced outputs &amp; waves</span>
               </li>
             </ol>
@@ -1077,7 +1078,9 @@
             <button type="button" class="copy-btn" data-copy-target="cmd-sf" data-i18n="common.copy">Copy</button>
           </div>
           <pre id="cmd-sf"><code>npx swarm-forge init
-npx swarm-forge doctor --security</code></pre>
+npx swarm-forge doctor --security --fix
+npx swarm-forge report --out swarm-report.html
+npx swarm-forge mcp --print-config</code></pre>
         </div>
       </article>
     </section>
@@ -1109,7 +1112,7 @@ npx swarm-forge doctor --security</code></pre>
           <div class="std-index">03</div>
           <h3 data-i18n="std.c3t">Verified Automation</h3>
           <p data-i18n="std.c3d">Every flagship release ships under MIT with reproducible automated test suites running continuously across Windows CI and Vitest.</p>
-          <div class="std-metric" data-i18n="std.c3m">197/197 Tests (101 Windows CI + 96 Vitest)</div>
+          <div class="std-metric" data-i18n="std.c3m">231/231 Tests (101 Windows CI + 130 Vitest)</div>
         </article>
       </div>
     </section>
@@ -1117,7 +1120,7 @@ npx swarm-forge doctor --security</code></pre>
 
   <footer>
     <div class="container footer-inner">
-      <span data-i18n="footer.summary">Tarik-ys · 2 Public OSS Repos · 4 GitHub Stars · 197 Passing Automated Tests · MIT</span>
+      <span data-i18n="footer.summary">Tarik-ys · 2 Public OSS Repos · 4 GitHub Stars · 231 Passing Automated Tests · MIT</span>
       <div class="footer-links">
         <a href="https://github.com/Tarik-ys" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://github.com/Tarik-ys/QuickCap" target="_blank" rel="noopener noreferrer">QuickCap</a>
@@ -1142,9 +1145,9 @@ npx swarm-forge doctor --security</code></pre>
           "term.privacyVal": "Zero",
           "term.license": "License",
           "m1.label": "OSS Releases",
-          "m1.note": "QuickCap v2.2.0 · swarm-forge v0.3.0",
+          "m1.note": "QuickCap v2.2.0 · swarm-forge v0.4.0",
           "m2.label": "Automated Tests",
-          "m2.note": "101 Windows CI + 96 Vitest",
+          "m2.note": "101 Windows CI + 130 Vitest",
           "m3.label": "AI IDEs",
           "m3.note": "Single source of truth",
           "m4.label": "Idle RAM",
@@ -1158,7 +1161,7 @@ npx swarm-forge doctor --security</code></pre>
           "common.copied": "Copied",
           "common.repo": "Repository",
           "common.release": "Release v2.2.0",
-          "common.releaseSf": "Release v0.3.0",
+          "common.releaseSf": "Release v0.4.0",
           "qc.badgePrivacy": "Zero Telemetry",
           "qc.summary": "Ultra-lightweight Windows screen recorder featuring an Instant Replay buffer (10s–5m), live screen annotation, keystroke overlay, and one-click MP3 audio extraction.",
           "qc.liveSite": "Live Site",
@@ -1175,21 +1178,21 @@ npx swarm-forge doctor --security</code></pre>
           "qc.a2": "Audio, drawing & keys",
           "qc.a4": "Instant Replay & exports",
           "qc.cmdTitle": "Quickstart (PowerShell / Scoop)",
-          "sf.badgeSec": "17 Security Rules",
-          "sf.summary": "Single source of truth for AI agent rules, reusable skills, conflict detection, token budgets, security audits (prompt-injection & secret leak scanner), and multi-agent swarm plans.",
+          "sf.badgeSec": "MCP Server · GitHub Action",
+          "sf.summary": "Single source of truth for AI agent rules, reusable skills, deterministic rule optimization, HTML governance reports, security audits, a native MCP stdio server, a GitHub Action, and multi-agent swarm plans.",
           "sf.st1k": "IDE Targets",
           "sf.st2k": "CLI Surface",
           "sf.st3k": "Registry",
           "sf.st4k": "Test Suite",
           "sf.f1": "Compile rules & skills once and sync deterministically across 8 AI coding IDEs.",
-          "sf.f2": "Security audit scanner with 17 rules catching prompt injections and secret leaks.",
-          "sf.f3": "Token budget tracking and conflict detection to eliminate contradictory rules.",
-          "sf.f4": "12 CLI commands with 10 curated skills and 4 built-in stack presets.",
+          "sf.f2": "Native MCP stdio server (6 tools, 3 resource types) and reusable GitHub Action.",
+          "sf.f3": "Self-contained HTML governance report, deterministic rule optimizer, and doctor --fix.",
+          "sf.f4": "15 CLI commands with 10 curated skills, 4 stack presets, and 17 security rules.",
           "sf.f5": "Wave-based multi-agent swarm planning with clear ownership boundaries.",
           "sf.targetsLabel": "8 AI IDEs:",
           "sf.a1": "Single source of truth",
-          "sf.a2": "17 rules + conflict check",
-          "sf.a3": "Deterministic validation",
+          "sf.a2": "17 rules + auto-fix",
+          "sf.a3": "Matrix, budgets & stdio tools",
           "sf.a4": "Synced outputs & waves",
           "sf.cmdTitle": "Quickstart (CLI)",
           "std.eyebrow": "Engineering Standards",
@@ -1201,8 +1204,8 @@ npx swarm-forge doctor --security</code></pre>
           "std.c2m": "Zero Telemetry · 17 Security Audit Rules",
           "std.c3t": "Verified Automation",
           "std.c3d": "Every flagship release ships under MIT with reproducible automated test suites running continuously across Windows CI and Vitest.",
-          "std.c3m": "197/197 Tests (101 Windows CI + 96 Vitest)",
-          "footer.summary": "Tarik-ys · 2 Public OSS Repos · 4 GitHub Stars · 197 Passing Automated Tests · MIT"
+          "std.c3m": "231/231 Tests (101 Windows CI + 130 Vitest)",
+          "footer.summary": "Tarik-ys · 2 Public OSS Repos · 4 GitHub Stars · 231 Passing Automated Tests · MIT"
         },
         tr: {
           title: "Tarik-ys — Açık Kaynak",
@@ -1217,9 +1220,9 @@ npx swarm-forge doctor --security</code></pre>
           "term.privacyVal": "Sıfır",
           "term.license": "Lisans",
           "m1.label": "Açık Kaynak Sürüm",
-          "m1.note": "QuickCap v2.2.0 · swarm-forge v0.3.0",
+          "m1.note": "QuickCap v2.2.0 · swarm-forge v0.4.0",
           "m2.label": "Otomatik Test",
-          "m2.note": "101 Windows CI + 96 Vitest",
+          "m2.note": "101 Windows CI + 130 Vitest",
           "m3.label": "Yapay Zekâ IDE",
           "m3.note": "Tek doğruluk kaynağı",
           "m4.label": "Boşta RAM",
@@ -1233,7 +1236,7 @@ npx swarm-forge doctor --security</code></pre>
           "common.copied": "Kopyalandı",
           "common.repo": "Depo",
           "common.release": "Sürüm v2.2.0",
-          "common.releaseSf": "Sürüm v0.3.0",
+          "common.releaseSf": "Sürüm v0.4.0",
           "qc.badgePrivacy": "Sıfır Telemetri",
           "qc.summary": "Anında Tekrar (10sn–5dk) tamponu, canlı ekran çizimi, tuş göstergesi ve tek tıkla MP3 ses çıkarma özelliklerine sahip ultra hafif Windows ekran kaydedici.",
           "qc.liveSite": "Canlı Site",
@@ -1250,21 +1253,21 @@ npx swarm-forge doctor --security</code></pre>
           "qc.a2": "Ses, çizim ve tuşlar",
           "qc.a4": "Anında Tekrar ve çıktılar",
           "qc.cmdTitle": "Hızlı Başlangıç (PowerShell / Scoop)",
-          "sf.badgeSec": "17 Güvenlik Kuralı",
-          "sf.summary": "Yapay zekâ ajan kuralları, yeniden kullanılabilir yetenekler, çakışma tespiti, token bütçeleri, güvenlik denetimi (prompt-injection ve gizli anahtar tarayıcı) ve çoklu ajan swarm planları için tek doğruluk kaynağı.",
+          "sf.badgeSec": "MCP Sunucusu · GitHub Action",
+          "sf.summary": "Yapay zekâ ajan kuralları, yeniden kullanılabilir yetenekler, deterministik kural optimizasyonu, HTML yönetişim raporları, güvenlik denetimi, yerel MCP stdio sunucusu, GitHub Action ve çoklu ajan swarm planları için tek doğruluk kaynağı.",
           "sf.st1k": "IDE Hedefleri",
           "sf.st2k": "CLI Yüzeyi",
           "sf.st3k": "Kayıt Defteri",
           "sf.st4k": "Test Paketi",
           "sf.f1": "Kuralları ve yetenekleri bir kez yazın, 8 yapay zekâ IDE'ye deterministik olarak eşitleyin.",
-          "sf.f2": "Prompt injection ve gizli anahtar sızıntılarını yakalayan 17 kurallı güvenlik tarayıcısı.",
-          "sf.f3": "Çelişen talimatları önlemek için token bütçesi takibi ve çakışma tespiti.",
-          "sf.f4": "10 hazır yetenek ve 4 yığın şablonuyla birlikte 12 CLI komutu.",
+          "sf.f2": "Yerel MCP stdio sunucusu (6 araç, 3 kaynak türü) ve yeniden kullanılabilir GitHub Action.",
+          "sf.f3": "Bağımsız HTML yönetişim raporu, deterministik kural optimize edici ve doctor --fix.",
+          "sf.f4": "10 hazır yetenek, 4 yığın şablonu ve 17 güvenlik kuralıyla 15 CLI komutu.",
           "sf.f5": "Net dosya sahipliği sınırlarına sahip dalga tabanlı çoklu ajan swarm planlaması.",
           "sf.targetsLabel": "8 Yapay Zekâ IDE:",
           "sf.a1": "Tek doğruluk kaynağı",
-          "sf.a2": "17 kural + çakışma kontrolü",
-          "sf.a3": "Deterministik doğrulama",
+          "sf.a2": "17 kural + otomatik düzeltme",
+          "sf.a3": "Matris, bütçeler ve stdio araçları",
           "sf.a4": "Eşitlenen çıktılar ve dalgalar",
           "sf.cmdTitle": "Hızlı Başlangıç (CLI)",
           "std.eyebrow": "Mühendislik Standartları",
@@ -1276,8 +1279,8 @@ npx swarm-forge doctor --security</code></pre>
           "std.c2m": "Sıfır Telemetri · 17 Güvenlik Denetim Kuralı",
           "std.c3t": "Doğrulanmış Otomasyon",
           "std.c3d": "Öne çıkan her sürüm MIT lisansıyla, Windows CI ve Vitest üzerinde sürekli çalışan otomatik test paketleriyle yayınlanır.",
-          "std.c3m": "197/197 Test (101 Windows CI + 96 Vitest)",
-          "footer.summary": "Tarik-ys · 2 Açık Kaynak Depo · 4 GitHub Yıldızı · 197 Geçen Otomatik Test · MIT"
+          "std.c3m": "231/231 Test (101 Windows CI + 130 Vitest)",
+          "footer.summary": "Tarik-ys · 2 Açık Kaynak Depo · 4 GitHub Yıldızı · 231 Geçen Otomatik Test · MIT"
         }
       };
 

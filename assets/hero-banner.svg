@@ -11,6 +11,6 @@
 
   <line x1="56" y1="148" x2="1144" y2="148" stroke="#21262d" stroke-width="1"/>
 
-  <text x="56" y="182" class="mono" font-size="13" fill="#8b949e">2 public repositories&#160;&#160;·&#160;&#160;197 passing tests&#160;&#160;·&#160;&#160;MIT licensed</text>
+  <text x="56" y="182" class="mono" font-size="13" fill="#8b949e">2 public repositories&#160;&#160;·&#160;&#160;231 passing tests&#160;&#160;·&#160;&#160;MIT licensed</text>
   <text x="1144" y="182" text-anchor="end" class="mono" font-size="13" fill="#8b949e">zero telemetry</text>
 </svg>
