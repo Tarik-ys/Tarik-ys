@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Tarik-ys — Ultra-lightweight desktop tools and AI developer infrastructure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Tarik-ys — C# / .NET 8 desktop utilities and Python 3.11+ AI developer infrastructure">
   <rect x="0.5" y="0.5" width="1199" height="219" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 
   <text x="56" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="600" letter-spacing="-1.2" fill="#f0f6fc">Tarik-ys</text>
-  <text x="56" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#8b949e">Ultra-lightweight desktop utilities and AI developer infrastructure.</text>
+  <text x="56" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#8b949e">C# / .NET 8 desktop utilities and Python 3.11+ AI developer infrastructure.</text>
 
   <line x1="56" y1="150" x2="1144" y2="150" stroke="#30363d" stroke-width="1"/>
 
-  <text x="56" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">3 public repositories  &#x00B7;  513 passing tests  &#x00B7;  MIT licensed</text>
+  <text x="56" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">3 public repositories  &#x00B7;  500 passing tests  &#x00B7;  MIT licensed</text>
   <text x="1144" y="184" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">zero telemetry</text>
 </svg>
