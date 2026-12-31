@@ -1,7 +1,7 @@
 <img src="./assets/hero-banner.svg" alt="Tarik-ys" width="100%" />
 
 [![Projects](https://img.shields.io/badge/Projects-3-161b22?style=flat-square&labelColor=0d1117)](https://github.com/Tarik-ys?tab=repositories)
-[![Tests](https://img.shields.io/badge/Tests-310%20passing-161b22?style=flat-square&labelColor=0d1117)](https://tarik-ys.github.io/Tarik-ys/#standards)
+[![Tests](https://img.shields.io/badge/Tests-311%20passing-161b22?style=flat-square&labelColor=0d1117)](https://tarik-ys.github.io/Tarik-ys/#standards)
 [![License: MIT](https://img.shields.io/badge/License-MIT-161b22?style=flat-square&labelColor=0d1117)](https://github.com/Tarik-ys?tab=repositories)
 [![Portfolio](https://img.shields.io/badge/Portfolio-tarik--ys.github.io-161b22?style=flat-square&labelColor=0d1117)](https://tarik-ys.github.io/Tarik-ys/)
 

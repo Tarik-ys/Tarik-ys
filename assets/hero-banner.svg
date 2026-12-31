@@ -6,6 +6,6 @@
 
   <line x1="56" y1="150" x2="1144" y2="150" stroke="#30363d" stroke-width="1"/>
 
-  <text x="56" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">3 public repositories  &#x00B7;  310 passing tests  &#x00B7;  MIT licensed</text>
+  <text x="56" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">3 public repositories  &#x00B7;  311 passing tests  &#x00B7;  MIT licensed</text>
   <text x="1144" y="184" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">zero telemetry</text>
 </svg>

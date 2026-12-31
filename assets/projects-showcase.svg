@@ -49,6 +49,6 @@
     <text x="28" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">generator &amp; GitHub Action.</text>
 
     <line x1="28" y1="190" x2="356" y2="190" stroke="#30363d" stroke-width="1"/>
-    <text x="28" y="219" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#c9d1d9">0 deps  &#x00B7;  7 cmds  &#x00B7;  68 tests</text>
+    <text x="28" y="219" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#c9d1d9">0 deps  &#x00B7;  7 cmds  &#x00B7;  69 tests</text>
   </g>
 </svg>
