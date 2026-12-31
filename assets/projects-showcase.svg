@@ -1,42 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Featured open-source projects: QuickCap v2.2.0 and swarm-forge v0.5.0">
-  <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, "Liberation Mono", monospace; }
-  </style>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Featured open-source projects: QuickCap v2.2.0, swarm-forge v0.5.0, and mcp-diet v0.1.0">
   <rect x="0" y="0" width="1200" height="250" rx="6" fill="#0d1117"/>
 
   <!-- QuickCap -->
   <g transform="translate(0, 0)">
-    <rect x="0.5" y="0.5" width="587" height="249" rx="6" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="383" height="249" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="28" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8b949e">01 / DESKTOP</text>
+    <text x="356" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8b949e">MIT</text>
 
-    <text x="36" y="48" class="mono" font-size="12" fill="#8b949e">01 / DESKTOP</text>
-    <text x="552" y="48" text-anchor="end" class="mono" font-size="12" fill="#8b949e">MIT</text>
+    <text x="28" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f0f6fc">QuickCap</text>
+    <text x="148" y="84" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#8b949e">v2.2.0</text>
 
-    <text x="36" y="92" class="sans" font-size="26" font-weight="600" letter-spacing="-0.6" fill="#f0f6fc">QuickCap<tspan dx="12" class="mono" font-size="13" font-weight="400" letter-spacing="0" fill="#8b949e">v2.2.0</tspan></text>
+    <text x="28" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">Lightweight Windows screen recorder</text>
+    <text x="28" y="139" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">with Instant Replay, live annotation,</text>
+    <text x="28" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">keystroke overlay &amp; MP3 extraction.</text>
 
-    <text x="36" y="130" class="sans" font-size="14.5" fill="#8b949e">Lightweight Windows screen recorder with Instant Replay,</text>
-    <text x="36" y="152" class="sans" font-size="14.5" fill="#8b949e">live annotation, keystroke overlay, and MP3 extraction.</text>
-
-    <line x1="36" y1="186" x2="552" y2="186" stroke="#21262d" stroke-width="1"/>
-
-    <text x="36" y="216" class="mono" font-size="12.5" fill="#c9d1d9">~25 MB RAM&#160;&#160;·&#160;&#160;.NET 8&#160;&#160;·&#160;&#160;EN/TR/DE&#160;&#160;·&#160;&#160;101 tests</text>
+    <line x1="28" y1="190" x2="356" y2="190" stroke="#30363d" stroke-width="1"/>
+    <text x="28" y="219" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#c9d1d9">~25 MB RAM  &#x00B7;  .NET 8  &#x00B7;  101 tests</text>
   </g>
 
   <!-- swarm-forge -->
-  <g transform="translate(612, 0)">
-    <rect x="0.5" y="0.5" width="587" height="249" rx="6" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <g transform="translate(408, 0)">
+    <rect x="0.5" y="0.5" width="383" height="249" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="28" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8b949e">02 / CLI INFRA</text>
+    <text x="356" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8b949e">MIT</text>
 
-    <text x="36" y="48" class="mono" font-size="12" fill="#8b949e">02 / CLI INFRASTRUCTURE</text>
-    <text x="552" y="48" text-anchor="end" class="mono" font-size="12" fill="#8b949e">MIT</text>
+    <text x="28" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f0f6fc">swarm-forge</text>
+    <text x="184" y="84" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#8b949e">v0.5.0</text>
 
-    <text x="36" y="92" class="sans" font-size="26" font-weight="600" letter-spacing="-0.6" fill="#f0f6fc">swarm-forge<tspan dx="12" class="mono" font-size="13" font-weight="400" letter-spacing="0" fill="#8b949e">v0.5.0</tspan></text>
+    <text x="28" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">AI agent rules, context explorer,</text>
+    <text x="28" y="139" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">MCP server, HTML governance reports,</text>
+    <text x="28" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">security audits &amp; GitHub Action.</text>
 
-    <text x="36" y="130" class="sans" font-size="14.5" fill="#8b949e">AI agent rules, context explorer (explain), MCP server,</text>
-    <text x="36" y="152" class="sans" font-size="14.5" fill="#8b949e">HTML governance reports, security audits, and Action.</text>
+    <line x1="28" y1="190" x2="356" y2="190" stroke="#30363d" stroke-width="1"/>
+    <text x="28" y="219" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#c9d1d9">8 IDEs  &#x00B7;  16 cmds  &#x00B7;  141 tests</text>
+  </g>
 
-    <line x1="36" y1="186" x2="552" y2="186" stroke="#21262d" stroke-width="1"/>
+  <!-- mcp-diet -->
+  <g transform="translate(816, 0)">
+    <rect x="0.5" y="0.5" width="383" height="249" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="28" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8b949e">03 / MCP TOOLING</text>
+    <text x="356" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8b949e">MIT</text>
 
-    <text x="36" y="216" class="mono" font-size="12.5" fill="#c9d1d9">8 IDEs&#160;&#160;·&#160;&#160;16 CLI cmds&#160;&#160;·&#160;&#160;MCP Server&#160;&#160;·&#160;&#160;141 tests</text>
+    <text x="28" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f0f6fc">mcp-diet</text>
+    <text x="142" y="84" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#8b949e">v0.1.0</text>
+
+    <text x="28" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">Audit, slim &amp; benchmark MCP server</text>
+    <text x="28" y="139" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">token bloat across AI IDEs. CLI stub</text>
+    <text x="28" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">generator &amp; GitHub Action.</text>
+
+    <line x1="28" y1="190" x2="356" y2="190" stroke="#30363d" stroke-width="1"/>
+    <text x="28" y="219" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#c9d1d9">0 deps  &#x00B7;  7 cmds  &#x00B7;  68 tests</text>
   </g>
 </svg>

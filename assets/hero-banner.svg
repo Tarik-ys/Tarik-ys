@@ -1,16 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Tarik-ys — Ultra-lightweight desktop tools and AI developer infrastructure">
-  <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, "Liberation Mono", monospace; }
-  </style>
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 
-  <rect x="0.5" y="0.5" width="1199" height="219" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+  <text x="56" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="600" letter-spacing="-1.2" fill="#f0f6fc">Tarik-ys</text>
+  <text x="56" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#8b949e">Ultra-lightweight desktop utilities and AI developer infrastructure.</text>
 
-  <text x="56" y="76" class="sans" font-size="44" font-weight="600" letter-spacing="-1.2" fill="#f0f6fc">Tarik-ys</text>
-  <text x="56" y="114" class="sans" font-size="18" font-weight="400" fill="#8b949e">Ultra-lightweight desktop utilities and AI developer infrastructure.</text>
+  <line x1="56" y1="150" x2="1144" y2="150" stroke="#30363d" stroke-width="1"/>
 
-  <line x1="56" y1="148" x2="1144" y2="148" stroke="#21262d" stroke-width="1"/>
-
-  <text x="56" y="182" class="mono" font-size="13" fill="#8b949e">2 public repositories&#160;&#160;·&#160;&#160;231 passing tests&#160;&#160;·&#160;&#160;MIT licensed</text>
-  <text x="1144" y="182" text-anchor="end" class="mono" font-size="13" fill="#8b949e">zero telemetry</text>
+  <text x="56" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">3 public repositories  &#x00B7;  310 passing tests  &#x00B7;  MIT licensed</text>
+  <text x="1144" y="184" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">zero telemetry</text>
 </svg>

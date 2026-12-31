@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Tarik-ys — Ultra-lightweight desktop tools and AI developer infrastructure. Featuring QuickCap v2.2.0 and swarm-forge v0.5.0." />
+  <meta name="description" content="Tarik-ys — Ultra-lightweight desktop tools and AI developer infrastructure. Featuring QuickCap v2.2.0, swarm-forge v0.5.0, and mcp-diet v0.1.0." />
   <meta name="theme-color" content="#09090b" />
   <title>Tarik-ys — Open Source</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='6' fill='%2309090b' stroke='%2327272a' stroke-width='2'/%3E%3Cpath d='M9 11l6 5-6 5M17 21h6' stroke='%23f4f4f5' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
@@ -762,7 +762,7 @@
       .tablist {
         width: 100%;
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
       }
 
       .tab-btn {
@@ -797,7 +797,6 @@
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#projects" data-i18n="nav.projects">Projects</a>
         <a href="#standards" data-i18n="nav.standards">Standards</a>
-        <a href="https://tarik-ys.github.io/QuickCap/" target="_blank" rel="noopener noreferrer">QuickCap Site</a>
       </nav>
 
       <div class="nav-actions">
@@ -837,8 +836,12 @@
                 <td>v0.5.0</td>
               </tr>
               <tr>
+                <th scope="row">mcp-diet</th>
+                <td>v0.1.0</td>
+              </tr>
+              <tr>
                 <th scope="row" data-i18n="term.tests">Tests</th>
-                <td>242 / 242</td>
+                <td>310 / 310</td>
               </tr>
               <tr>
                 <th scope="row" data-i18n="term.privacy">Telemetry</th>
@@ -855,14 +858,14 @@
 
       <div class="metrics-strip" aria-label="Verified repository metrics">
         <div class="metric-cell">
-          <div class="metric-value">2</div>
+          <div class="metric-value">3</div>
           <div class="metric-label" data-i18n="m1.label">OSS Releases</div>
-          <div class="metric-note" data-i18n="m1.note">QuickCap v2.2.0 · swarm-forge v0.5.0</div>
+          <div class="metric-note" data-i18n="m1.note">QuickCap · swarm-forge · mcp-diet</div>
         </div>
         <div class="metric-cell">
-          <div class="metric-value">242</div>
+          <div class="metric-value">310</div>
           <div class="metric-label" data-i18n="m2.label">Automated Tests</div>
-          <div class="metric-note" data-i18n="m2.note">101 Windows CI + 141 Vitest</div>
+          <div class="metric-note" data-i18n="m2.note">101 Windows CI + 209 Vitest</div>
         </div>
         <div class="metric-cell">
           <div class="metric-value">8</div>
@@ -870,9 +873,9 @@
           <div class="metric-note" data-i18n="m3.note">Single source of truth</div>
         </div>
         <div class="metric-cell">
-          <div class="metric-value">~25 MB</div>
-          <div class="metric-label" data-i18n="m4.label">Idle RAM</div>
-          <div class="metric-note" data-i18n="m4.note">QuickCap Windows footprint</div>
+          <div class="metric-value" data-i18n="m4.value">Zero</div>
+          <div class="metric-label" data-i18n="m4.label">Telemetry</div>
+          <div class="metric-note" data-i18n="m4.note">MIT · offline-first tooling</div>
         </div>
       </div>
     </section>
@@ -893,6 +896,10 @@
           <button type="button" class="tab-btn" role="tab" id="tab-sf" aria-selected="false" aria-controls="panel-sf" tabindex="-1">
             <span>swarm-forge</span>
             <span class="tab-ver">v0.5.0</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-md" aria-selected="false" aria-controls="panel-md" tabindex="-1">
+            <span>mcp-diet</span>
+            <span class="tab-ver">v0.1.0</span>
           </button>
         </div>
       </div>
@@ -1085,6 +1092,97 @@ npx swarm-forge report --out swarm-report.html
 npx swarm-forge mcp --print-config</code></pre>
         </div>
       </article>
+
+      <!-- mcp-diet Panel -->
+      <article id="panel-md" class="spotlight-panel" role="tabpanel" aria-labelledby="tab-md" hidden>
+        <div class="sp-top">
+          <div>
+            <div class="sp-title-row">
+              <h3>mcp-diet</h3>
+              <span class="sp-meta">v0.1.0 · MIT · <span data-i18n="md.badge">Zero Runtime Deps · GitHub Action</span></span>
+            </div>
+            <p class="sp-summary" data-i18n="md.summary">
+              Audit, slim, and benchmark Model Context Protocol (MCP) server token bloat across AI coding IDEs with a deterministic schema slimmer, CLI stub generator, HTML/JSON reports, and CI budget enforcement.
+            </p>
+          </div>
+          <div class="sp-links">
+            <a class="btn btn-primary btn-sm" href="https://tarik-ys.github.io/mcp-diet/" target="_blank" rel="noopener noreferrer" data-i18n="md.liveSite">Interactive Calculator</a>
+            <a class="btn btn-sm" href="https://github.com/Tarik-ys/mcp-diet/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer" data-i18n="common.releaseMd">Release v0.1.0</a>
+            <a class="btn btn-sm" href="https://github.com/Tarik-ys/mcp-diet" target="_blank" rel="noopener noreferrer" data-i18n="common.repo">Repository</a>
+          </div>
+        </div>
+
+        <div class="stack-row">
+          <span>TypeScript</span>
+          <span>Node.js &gt;= 20</span>
+          <span>MCP</span>
+          <span>Zero Deps</span>
+          <span>Vitest</span>
+          <span>GitHub Actions</span>
+        </div>
+
+        <div class="sp-metrics">
+          <div class="sp-stat">
+            <div class="sp-stat-k" data-i18n="md.st1k">Dependencies</div>
+            <div class="sp-stat-v" data-i18n="md.st1v">0 runtime deps</div>
+          </div>
+          <div class="sp-stat">
+            <div class="sp-stat-k" data-i18n="md.st2k">CLI Surface</div>
+            <div class="sp-stat-v" data-i18n="md.st2v">7 commands</div>
+          </div>
+          <div class="sp-stat">
+            <div class="sp-stat-k" data-i18n="md.st3k">Sample Savings</div>
+            <div class="sp-stat-v" data-i18n="md.st3v">-491 tok (20.5%)</div>
+          </div>
+          <div class="sp-stat">
+            <div class="sp-stat-k" data-i18n="md.st4k">Test Suite</div>
+            <div class="sp-stat-v">68 / 68 tests</div>
+          </div>
+        </div>
+
+        <div class="sp-body">
+          <div class="sub-box">
+            <h4 data-i18n="common.features">Key Features</h4>
+            <ul class="feature-list">
+              <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="md.f1">BPE-calibrated offline token estimator and monthly pricing model for Claude, GPT, and Gemini.</span></li>
+              <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="md.f2">Detects 8 MCP anti-patterns and assigns a Diet Grade (A+ to F) with context window % tax.</span></li>
+              <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="md.f3">Deterministic, idempotent schema slimmer cutting 2,400 down to 1,909 tokens (-20.5%) in the sample stack.</span></li>
+              <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="md.f4">Live stdio JSON-RPC 2.0 MCP introspector plus secret-redacted IDE config discovery.</span></li>
+              <li><span class="bullet" aria-hidden="true">—</span><span data-i18n="md.f5">CLI wrapper stub generator (to-cli), offline HTML reports, and composite GitHub Action.</span></li>
+            </ul>
+          </div>
+
+          <div class="sub-box">
+            <h4 data-i18n="common.arch">Architecture Flow</h4>
+            <ol class="arch-list">
+              <li>
+                <strong>Config Discovery / Static JSON / Live stdio</strong>
+                <span data-i18n="md.a1">Secret-redacted ingestion</span>
+              </li>
+              <li>
+                <strong>Tokenizer, Pricing &amp; 8-Rule Analyzer</strong>
+                <span data-i18n="md.a2">Diet Grade &amp; tax report</span>
+              </li>
+              <li>
+                <strong>Deterministic Slimmer &amp; to-cli Generator</strong>
+                <span data-i18n="md.a3">Idempotent compaction</span>
+              </li>
+              <li>
+                <strong>CLI Table · JSON · HTML · GitHub Action</strong>
+                <span data-i18n="md.a4">CI budget enforcement</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="cmd-box">
+          <div class="cmd-head">
+            <span data-i18n="md.cmdTitle">Quickstart (CLI)</span>
+            <button type="button" class="copy-btn" data-copy-target="cmd-md" data-i18n="common.copy">Copy</button>
+          </div>
+          <pre id="cmd-md"><code>npx mcp-diet audit examples/bloated-mcp-tools.json</code></pre>
+        </div>
+      </article>
     </section>
 
     <section id="standards" class="section">
@@ -1114,7 +1212,7 @@ npx swarm-forge mcp --print-config</code></pre>
           <div class="std-index">03</div>
           <h3 data-i18n="std.c3t">Verified Automation</h3>
           <p data-i18n="std.c3d">Every flagship release ships under MIT with reproducible automated test suites running continuously across Windows CI and Vitest.</p>
-          <div class="std-metric" data-i18n="std.c3m">242/242 Tests (101 Windows CI + 141 Vitest)</div>
+          <div class="std-metric" data-i18n="std.c3m">310/310 Tests (101 Windows CI + 209 Vitest)</div>
         </article>
       </div>
     </section>
@@ -1122,11 +1220,12 @@ npx swarm-forge mcp --print-config</code></pre>
 
   <footer>
     <div class="container footer-inner">
-      <span data-i18n="footer.summary">Tarik-ys · 2 Public OSS Repos · 4 GitHub Stars · 242 Passing Automated Tests · MIT</span>
+      <span data-i18n="footer.summary">Tarik-ys · 3 Public OSS Repos · 310 Passing Automated Tests · MIT</span>
       <div class="footer-links">
         <a href="https://github.com/Tarik-ys" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://github.com/Tarik-ys/QuickCap" target="_blank" rel="noopener noreferrer">QuickCap</a>
         <a href="https://github.com/Tarik-ys/swarm-forge" target="_blank" rel="noopener noreferrer">swarm-forge</a>
+        <a href="https://github.com/Tarik-ys/mcp-diet" target="_blank" rel="noopener noreferrer">mcp-diet</a>
       </div>
     </div>
   </footer>
@@ -1147,13 +1246,14 @@ npx swarm-forge mcp --print-config</code></pre>
           "term.privacyVal": "Zero",
           "term.license": "License",
           "m1.label": "OSS Releases",
-          "m1.note": "QuickCap v2.2.0 · swarm-forge v0.5.0",
+          "m1.note": "QuickCap · swarm-forge · mcp-diet",
           "m2.label": "Automated Tests",
-          "m2.note": "101 Windows CI + 141 Vitest",
+          "m2.note": "101 Windows CI + 209 Vitest",
           "m3.label": "AI IDEs",
           "m3.note": "Single source of truth",
-          "m4.label": "Idle RAM",
-          "m4.note": "QuickCap Windows footprint",
+          "m4.value": "Zero",
+          "m4.label": "Telemetry",
+          "m4.note": "MIT · offline-first tooling",
           "projects.eyebrow": "Project Spotlight",
           "projects.title": "Featured Open-Source Releases",
           "projects.desc": "Switch between flagship projects to inspect architecture flow, verified metrics, and copyable quickstart commands.",
@@ -1164,6 +1264,7 @@ npx swarm-forge mcp --print-config</code></pre>
           "common.repo": "Repository",
           "common.release": "Release v2.2.0",
           "common.releaseSf": "Release v0.5.0",
+          "common.releaseMd": "Release v0.1.0",
           "qc.badgePrivacy": "Zero Telemetry",
           "qc.summary": "Ultra-lightweight Windows screen recorder featuring an Instant Replay buffer (10s–5m), live screen annotation, keystroke overlay, and one-click MP3 audio extraction.",
           "qc.liveSite": "Live Site",
@@ -1198,6 +1299,26 @@ npx swarm-forge mcp --print-config</code></pre>
           "sf.a3": "explain, budgets & stdio tools",
           "sf.a4": "Synced outputs & waves",
           "sf.cmdTitle": "Quickstart (CLI)",
+          "md.badge": "Zero Runtime Deps · GitHub Action",
+          "md.liveSite": "Interactive Calculator",
+          "md.summary": "Audit, slim, and benchmark Model Context Protocol (MCP) server token bloat across AI coding IDEs with a deterministic schema slimmer, CLI stub generator, HTML/JSON reports, and CI budget enforcement.",
+          "md.st1k": "Dependencies",
+          "md.st1v": "0 runtime deps",
+          "md.st2k": "CLI Surface",
+          "md.st2v": "7 commands",
+          "md.st3k": "Sample Savings",
+          "md.st3v": "-491 tok (20.5%)",
+          "md.st4k": "Test Suite",
+          "md.f1": "BPE-calibrated offline token estimator and monthly pricing model for Claude, GPT, and Gemini.",
+          "md.f2": "Detects 8 MCP anti-patterns and assigns a Diet Grade (A+ to F) with context window % tax.",
+          "md.f3": "Deterministic, idempotent schema slimmer cutting 2,400 down to 1,909 tokens (-20.5%) in the sample stack.",
+          "md.f4": "Live stdio JSON-RPC 2.0 MCP introspector plus secret-redacted IDE config discovery.",
+          "md.f5": "CLI wrapper stub generator (to-cli), offline HTML reports, and composite GitHub Action.",
+          "md.a1": "Secret-redacted ingestion",
+          "md.a2": "Diet Grade & tax report",
+          "md.a3": "Idempotent compaction",
+          "md.a4": "CI budget enforcement",
+          "md.cmdTitle": "Quickstart (CLI)",
           "std.eyebrow": "Engineering Standards",
           "std.title": "How Every Release Is Built",
           "std.c1t": "Minimal Footprint",
@@ -1207,8 +1328,8 @@ npx swarm-forge mcp --print-config</code></pre>
           "std.c2m": "Zero Telemetry · 17 Security Audit Rules",
           "std.c3t": "Verified Automation",
           "std.c3d": "Every flagship release ships under MIT with reproducible automated test suites running continuously across Windows CI and Vitest.",
-          "std.c3m": "242/242 Tests (101 Windows CI + 141 Vitest)",
-          "footer.summary": "Tarik-ys · 2 Public OSS Repos · 4 GitHub Stars · 242 Passing Automated Tests · MIT"
+          "std.c3m": "310/310 Tests (101 Windows CI + 209 Vitest)",
+          "footer.summary": "Tarik-ys · 3 Public OSS Repos · 310 Passing Automated Tests · MIT"
         },
         tr: {
           title: "Tarik-ys — Açık Kaynak",
@@ -1223,13 +1344,14 @@ npx swarm-forge mcp --print-config</code></pre>
           "term.privacyVal": "Sıfır",
           "term.license": "Lisans",
           "m1.label": "Açık Kaynak Sürüm",
-          "m1.note": "QuickCap v2.2.0 · swarm-forge v0.5.0",
+          "m1.note": "QuickCap · swarm-forge · mcp-diet",
           "m2.label": "Otomatik Test",
-          "m2.note": "101 Windows CI + 141 Vitest",
+          "m2.note": "101 Windows CI + 209 Vitest",
           "m3.label": "Yapay Zekâ IDE",
           "m3.note": "Tek doğruluk kaynağı",
-          "m4.label": "Boşta RAM",
-          "m4.note": "QuickCap Windows kullanımı",
+          "m4.value": "Sıfır",
+          "m4.label": "Telemetri",
+          "m4.note": "MIT · çevrimdışı öncelikli",
           "projects.eyebrow": "Proje Vitrini",
           "projects.title": "Öne Çıkan Açık Kaynak Sürümler",
           "projects.desc": "Mimari akışı, doğrulanmış metrikleri ve kopyalanabilir hızlı başlangıç komutlarını görmek için projeler arasında geçiş yapın.",
@@ -1240,6 +1362,7 @@ npx swarm-forge mcp --print-config</code></pre>
           "common.repo": "Depo",
           "common.release": "Sürüm v2.2.0",
           "common.releaseSf": "Sürüm v0.5.0",
+          "common.releaseMd": "Sürüm v0.1.0",
           "qc.badgePrivacy": "Sıfır Telemetri",
           "qc.summary": "Anında Tekrar (10sn–5dk) tamponu, canlı ekran çizimi, tuş göstergesi ve tek tıkla MP3 ses çıkarma özelliklerine sahip ultra hafif Windows ekran kaydedici.",
           "qc.liveSite": "Canlı Site",
@@ -1274,6 +1397,26 @@ npx swarm-forge mcp --print-config</code></pre>
           "sf.a3": "explain, bütçeler ve stdio araçları",
           "sf.a4": "Eşitlenen çıktılar ve dalgalar",
           "sf.cmdTitle": "Hızlı Başlangıç (CLI)",
+          "md.badge": "Sıfır Çalışma Zamanı Bağımlılığı · GitHub Action",
+          "md.liveSite": "Etkileşimli Hesaplayıcı",
+          "md.summary": "Deterministik şema sadeleştirici, CLI stub üreteci, HTML/JSON raporları ve CI bütçe denetimiyle yapay zekâ IDE'lerindeki MCP sunucu token şişkinliğini denetleyin, küçültün ve ölçün.",
+          "md.st1k": "Bağımlılık",
+          "md.st1v": "0 bağımlılık",
+          "md.st2k": "CLI Yüzeyi",
+          "md.st2v": "7 komut",
+          "md.st3k": "Örnek Tasarruf",
+          "md.st3v": "-491 tok (%20,5)",
+          "md.st4k": "Test Paketi",
+          "md.f1": "Claude, GPT ve Gemini için BPE kalibreli çevrimdışı token tahmincisi ve aylık maliyet modeli.",
+          "md.f2": "8 MCP anti-pattern tespit eder; bağlam penceresi vergisiyle A+ ile F arası Diet Grade verir.",
+          "md.f3": "Deterministik ve idempotent şema sadeleştirici örnek pakette 2.400 → 1.909 token (%20,5) düşürür.",
+          "md.f4": "Canlı stdio JSON-RPC 2.0 MCP inceleyici ve gizli anahtarları maskeleyen IDE yapılandırma keşfi.",
+          "md.f5": "CLI sarmalayıcı üreteci (to-cli), çevrimdışı HTML raporları ve bileşik GitHub Action.",
+          "md.a1": "Gizli anahtar maskelemeli alım",
+          "md.a2": "Diet Grade ve maliyet raporu",
+          "md.a3": "İdempotent sıkıştırma",
+          "md.a4": "CI bütçe denetimi",
+          "md.cmdTitle": "Hızlı Başlangıç (CLI)",
           "std.eyebrow": "Mühendislik Standartları",
           "std.title": "Her Sürüm Nasıl İnşa Edilir",
           "std.c1t": "Minimal Ayak İzi",
@@ -1283,8 +1426,8 @@ npx swarm-forge mcp --print-config</code></pre>
           "std.c2m": "Sıfır Telemetri · 17 Güvenlik Denetim Kuralı",
           "std.c3t": "Doğrulanmış Otomasyon",
           "std.c3d": "Öne çıkan her sürüm MIT lisansıyla, Windows CI ve Vitest üzerinde sürekli çalışan otomatik test paketleriyle yayınlanır.",
-          "std.c3m": "242/242 Test (101 Windows CI + 141 Vitest)",
-          "footer.summary": "Tarik-ys · 2 Açık Kaynak Depo · 4 GitHub Yıldızı · 242 Geçen Otomatik Test · MIT"
+          "std.c3m": "310/310 Test (101 Windows CI + 209 Vitest)",
+          "footer.summary": "Tarik-ys · 3 Açık Kaynak Depo · 310 Geçen Otomatik Test · MIT"
         }
       };
 
